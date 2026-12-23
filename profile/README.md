@@ -1,42 +1,50 @@
 <div align="center">
-  <h1>CAPI Technologies</h1>
-  <p><strong>Building intelligent, workflow-driven SaaS powered by modern LLMs.</strong></p>
-  
-  <p>
-    <img src="https://img.shields.io/badge/Status-Early%20Stage%20(MVP)-blue?style=flat-square" alt="Status" />
-    <img src="https://img.shields.io/badge/Architecture-Next.js%20%7C%20Supabase-success?style=flat-square" alt="Architecture" />
-    <img src="https://img.shields.io/badge/Focus-AI%20SaaS-violet?style=flat-square" alt="Focus" />
-  </p>
+  <img src="https://raw.githubusercontent.com/capi-techno/.github/main/assets/capi-wolf-only.png" alt="CAPI Labz" width="180" />
+  <h1>CAPI Labz</h1>
+  <p><strong>Building scalable digital products, commerce platforms, and intelligent workflow-driven software.</strong></p>
 </div>
 
 ---
 
 ### Overview
 
-CAPI is a product-driven technology venture developing intelligent SaaS tools. We specialize in transforming unstructured inputs into structured, actionable, and exportable outcomes using optimized LLM orchestration pipelines.
+**CAPI Labz** is a product-driven engineering venture building reliable web, mobile, and AI-assisted software. We focus on clean system architecture, strong data security, and turning complex workflows into simple, usable products across internal operations, digital commerce, and intelligent SaaS.
 
 ---
 
-### Tech Stack
+### What We Build
+
+- **Digital Commerce & Marketplaces** — End-to-end buyer, seller, moderation, and order workflows built for reliability and trust.
+- **Internal Operations Platforms** — Task management, project tracking, attendance, analytics, and team collaboration tools delivered across web, mobile, and PWA.
+- **Intelligent AI Workflows** — Structured, prompt-engineered pipelines that transform unstructured inputs into reliable, actionable outputs.
+
+---
+
+### Core Tech Stack
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Frontend** | Next.js, React, Tailwind CSS |
-| **Backend & APIs** | Node.js, Next.js Route Handlers |
-| **Data & Storage** | PostgreSQL via Supabase |
-| **Model Integration** | Anthropic Claude API, OpenAI API |
-| **Infrastructure** | Vercel, Supabase Platform |
+| **Web & Mobile** | TypeScript, React, Next.js, React Native (Expo), Tailwind CSS, PWA |
+| **Backend & APIs** | Node.js, Next.js Route Handlers, Supabase Edge Functions |
+| **Database & Storage** | PostgreSQL (Supabase), Row-Level Security (RLS), Supabase Storage |
+| **AI & Orchestration** | Anthropic Claude API, OpenAI API, structured JSON pipelines |
+| **Cloud & CI/CD** | Vercel, Cloudflare, Expo EAS, GitHub Actions, Sentry |
 
 ---
 
-### Engineering & Development
+### Engineering Principles
 
-* **LLM Orchestration:** Robust prompt engineering, context evaluation, and structured JSON output pipelines.
-* **Architecture:** Serverless, end-to-end TypeScript architecture prioritizing sub-second response handling and secure data isolation.
-* **Roadmap:** Currently iterating through MVP core validation and user feedback cycles.
+- **Security First:** Strict Row-Level Security (RLS), role-based access control, and least-privilege data isolation across all products.
+- **End-to-End Type Safety:** Shared TypeScript contracts and schema validation from database to UI.
+- **Pragmatic Architecture:** Serverless-first, maintainable systems designed to ship fast without sacrificing reliability.
+- **Continuous Quality:** Automated linting, typechecking, testing, and progressive deployment pipelines.
 
 ---
 
 ### Contact & Collaboration
 
-We are currently focused on foundational development. For technical discussions, partnerships, or inquiries, reach out through our repositories or connect via our founding team.
+We are currently focused on building and validating our core product suite. For technical discussions, partnerships, or inquiries, reach out through our repositories or connect with the **CAPI Labz** founding team.
+
+<div align="center">
+  <sub>© CAPI Labz. All rights reserved.</sub>
+</div>
